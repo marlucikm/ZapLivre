@@ -1,0 +1,6 @@
+{
+  "name": "ZapLivre",
+  "description": "Mensageiro completo com número virtual sem chip, chats, figurinhas, stories e chamadas com sobreposição.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
